@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name</title>
-<meta name="description" content="My personal website and projects.">
+<title>Anh (Anthea) Thai</title>
+<meta name="description" content="Learning to build ideas from scratch, one small project at a time.">
 <style>
   /* Change these colors to restyle the whole site */
   :root {
@@ -15,7 +15,6 @@
     --accent: #f26b4e;
     --one: #ffc9ba;
     --two: #b9ddd3;
-    --three: #f7dc8b;
   }
   * { box-sizing: border-box; margin: 0; }
   html { scroll-behavior: smooth; }
@@ -32,7 +31,7 @@
 
   header { padding: 88px 0 104px; }
   h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
-  h1 { font-size: clamp(44px, 9vw, 92px); letter-spacing: -0.03em; }
+  h1 { font-size: clamp(32px, 9vw, 92px); letter-spacing: -0.03em; }
   header p { font-size: clamp(20px, 2.6vw, 26px); line-height: 1.45; max-width: 32ch; margin-top: 24px; color: var(--soft); }
 
   section { border-top: 2px solid var(--ink); padding: 32px 0 88px; }
@@ -41,6 +40,7 @@
   .project { display: grid; grid-template-columns: 5fr 6fr; gap: 32px; align-items: center; }
   .project + .project { margin-top: 48px; }
   .cover { aspect-ratio: 3 / 2; border-radius: 12px; width: 100%; display: grid; place-items: center; object-fit: cover; }
+  .cover svg { width: 72%; }
   .project h3 { font-size: 26px; margin-bottom: 8px; }
   .project p { color: var(--soft); margin-bottom: 12px; max-width: 48ch; }
 
@@ -50,6 +50,7 @@
   footer { padding: 24px 0 48px; color: var(--soft); font-size: 16px; }
 
   @media (max-width: 680px) {
+    nav { gap: 8px 14px; font-size: 16px; }
     header { padding: 56px 0 72px; }
     .project { grid-template-columns: 1fr; gap: 16px; }
     section { padding-bottom: 64px; }
@@ -61,7 +62,7 @@
 <div class="wrap">
 
   <nav>
-    <a href="#top">Your Name</a>
+    <a href="#top">Anthea Thai</a>
     <a href="#projects">Projects</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
@@ -69,36 +70,50 @@
 
   <!-- INTRO -->
   <header id="top">
-    <h1>Hi, I’m Your Name</h1>
-    <p>Say what you do here, and what kind of work you’re looking for.</p>
+    <h1>Hi, I’m<br>Anh (Anthea) Thai</h1>
+    <p>I’m learning to build ideas from scratch, one small project at a time.</p>
   </header>
 
   <!-- PROJECTS: copy one <article> block to add another project -->
   <section id="projects">
-    <h2>Projects</h2>
+    <h2>What I’m working on</h2>
 
     <article class="project">
       <!-- To use a photo: <img class="cover" src="photo.jpg" alt="Describe the photo"> -->
-      <div class="cover" style="background: var(--one)">Project image</div>
+      <div class="cover" style="background: var(--one)">
+        <svg viewBox="0 0 240 150" role="img" aria-label="Drawing of a small video beside a page of notes">
+          <rect width="240" height="150" rx="10" fill="#14342e"/>
+          <rect x="12" y="12" width="52" height="84" rx="6" fill="#f26b4e"/>
+          <path d="M31 42v24l20-12z" fill="#fff"/>
+          <rect x="76" y="12" width="152" height="104" rx="6" fill="#fff"/>
+          <path d="M90 34h96M90 52h116M90 70h72" stroke="#bdd0ca" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="24" cy="133" r="7" fill="#ffc9ba"/>
+          <path d="M44 133h184" stroke="#4b665f" stroke-width="5" stroke-linecap="round"/>
+        </svg>
+      </div>
       <div>
-        <h3>First project</h3>
-        <p>What is it, who is it for, and what did you do?</p>
+        <h3>Focus Desk</h3>
+        <p>An idea for playing background videos while I work, without covering my screen.</p>
+        <p>Early version, built with AI help.</p>
       </div>
     </article>
 
     <article class="project">
-      <div class="cover" style="background: var(--two)">Project image</div>
-      <div>
-        <h3>Second project</h3>
-        <p>What problem were you solving, and how did it turn out?</p>
+      <div class="cover" style="background: var(--two)">
+        <svg viewBox="0 0 240 150" role="img" aria-label="Drawing of a shop page beside a review video">
+          <rect width="150" height="150" rx="10" fill="#fff"/>
+          <rect x="14" y="14" width="56" height="70" rx="6" fill="#ffc9ba"/>
+          <path d="M84 24h50M84 42h36" stroke="#bdd0ca" stroke-width="6" stroke-linecap="round"/>
+          <rect x="84" y="60" width="50" height="20" rx="10" fill="#f26b4e"/>
+          <path d="M18 106h112M18 124h80" stroke="#bdd0ca" stroke-width="6" stroke-linecap="round"/>
+          <rect x="162" width="78" height="150" rx="10" fill="#14342e"/>
+          <path d="M188 56v36l30-18z" fill="#fff"/>
+        </svg>
       </div>
-    </article>
-
-    <article class="project">
-      <div class="cover" style="background: var(--three)">Project image</div>
       <div>
-        <h3>Third project</h3>
-        <p>What did you learn while making it?</p>
+        <h3>Review Finder</h3>
+        <p>An idea for seeing TikTok reviews next to the product I’m shopping for.</p>
+        <p>Early version, built with AI help.</p>
       </div>
     </article>
   </section>
@@ -106,8 +121,7 @@
   <!-- ABOUT -->
   <section id="about" class="about">
     <h2>About</h2>
-    <p>Write two or three sentences about yourself: what you do or study, and what you enjoy making.</p>
-    <p>Then add a few skills or tools you use.</p>
+    <p>I’m new to building websites and apps. I’m using this site to keep track of what I try and what I learn.</p>
   </section>
 
   <!-- CONTACT: this page is public, so only add details you want everyone to see -->
@@ -116,7 +130,7 @@
     <p>Find me on <a href="https://github.com/anthea7824">GitHub</a>.</p>
   </section>
 
-  <footer>Made by Your Name</footer>
+  <footer>Made by Anh (Anthea) Thai</footer>
 </div>
 </body>
 </html>
