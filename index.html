@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name</title>
+<meta name="description" content="My personal website and projects.">
+<style>
+  /* Change these colors to restyle the whole site */
+  :root {
+    --page: #edf3f1;
+    --ink: #14342e;
+    --soft: #4b665f;
+    --line: #bdd0ca;
+    --accent: #f26b4e;
+    --one: #ffc9ba;
+    --two: #b9ddd3;
+    --three: #f7dc8b;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--page); color: var(--ink); font: 18px/1.6 "Segoe UI", system-ui, sans-serif; }
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
+  a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+  a:hover { text-decoration-thickness: 4px; }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+
+  nav { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 24px 0; }
+  nav a { text-decoration: none; }
+  nav a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+  nav a:first-child { font-weight: 700; margin-right: auto; }
+
+  header { padding: 88px 0 104px; }
+  h1, h2, h3 { line-height: 1.1; text-wrap: balance; }
+  h1 { font-size: clamp(44px, 9vw, 92px); letter-spacing: -0.03em; }
+  header p { font-size: clamp(20px, 2.6vw, 26px); line-height: 1.45; max-width: 32ch; margin-top: 24px; color: var(--soft); }
+
+  section { border-top: 2px solid var(--ink); padding: 32px 0 88px; }
+  h2 { font-size: 32px; margin-bottom: 32px; }
+
+  .project { display: grid; grid-template-columns: 5fr 6fr; gap: 32px; align-items: center; }
+  .project + .project { margin-top: 48px; }
+  .cover { aspect-ratio: 3 / 2; border-radius: 12px; width: 100%; display: grid; place-items: center; object-fit: cover; }
+  .project h3 { font-size: 26px; margin-bottom: 8px; }
+  .project p { color: var(--soft); margin-bottom: 12px; max-width: 48ch; }
+
+  .about p { max-width: 60ch; }
+  .about p + p { margin-top: 16px; }
+  .contact p { font-size: 22px; }
+  footer { padding: 24px 0 48px; color: var(--soft); font-size: 16px; }
+
+  @media (max-width: 680px) {
+    header { padding: 56px 0 72px; }
+    .project { grid-template-columns: 1fr; gap: 16px; }
+    section { padding-bottom: 64px; }
+  }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <nav>
+    <a href="#top">Your Name</a>
+    <a href="#projects">Projects</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- INTRO -->
+  <header id="top">
+    <h1>Hi, I’m Your Name</h1>
+    <p>Say what you do here, and what kind of work you’re looking for.</p>
+  </header>
+
+  <!-- PROJECTS: copy one <article> block to add another project -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="project">
+      <!-- To use a photo: <img class="cover" src="photo.jpg" alt="Describe the photo"> -->
+      <div class="cover" style="background: var(--one)">Project image</div>
+      <div>
+        <h3>First project</h3>
+        <p>What is it, who is it for, and what did you do?</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="cover" style="background: var(--two)">Project image</div>
+      <div>
+        <h3>Second project</h3>
+        <p>What problem were you solving, and how did it turn out?</p>
+      </div>
+    </article>
+
+    <article class="project">
+      <div class="cover" style="background: var(--three)">Project image</div>
+      <div>
+        <h3>Third project</h3>
+        <p>What did you learn while making it?</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About</h2>
+    <p>Write two or three sentences about yourself: what you do or study, and what you enjoy making.</p>
+    <p>Then add a few skills or tools you use.</p>
+  </section>
+
+  <!-- CONTACT: this page is public, so only add details you want everyone to see -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Find me on <a href="https://github.com/anthea7824">GitHub</a>.</p>
+  </section>
+
+  <footer>Made by Your Name</footer>
+</div>
+</body>
+</html>
